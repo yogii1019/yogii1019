@@ -2,7 +2,7 @@
 
 A static software engineering portfolio with a 3D particle scene that responds to pointer movement and scrolling.
 
-[Open the hosted portfolio](https://yogeshwaran-portfolio.boiledswift128.chatgpt.site/). The hosted site uses owner-only access.
+[Open the hosted portfolio](https://yogeshwaran-portfolio.boiledswift128.chatgpt.site/). Anyone with the link can open it.
 
 ## Edit the portfolio
 
